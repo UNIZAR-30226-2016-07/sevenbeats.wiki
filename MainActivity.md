@@ -4,6 +4,7 @@ El botón de añadir canciones se llama "MainActivity_boton_anyadir".<br>
 El botón de busqueda se llama "MainActivity_boton_busqueda".<br><br>
 
 En la ventana principal también se utiliza un ListView ("MainActivity_lista_principal") para mostrar las canciones o los álbumes.<br>
+Por si te atreves he añadido un GridLayout llamado "MainActivity_lista_cuadrada" para mostrar las caratulas de los albumes.<br>
 Para cambiar el titulo de la ventana se utiliza "setTitle('lo que sea');".
 
 Direcciones útiles:<br>
