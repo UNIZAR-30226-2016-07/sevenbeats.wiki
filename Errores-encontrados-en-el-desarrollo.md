@@ -8,6 +8,6 @@
 
 ##SeeSong:
 1. Problemas con los permisos para acceder a los archivos de imagénes.<br>
- Solución: cambiar el android manifest.
+ Solución: cambiar el android manifest y la ruta a los archivos.
 2. Problemas con el rating, daba falla en el thread principal y no se guardaba bien en la base de datos. <br>
  Solución: mover el acceso a la base de datos a otro thread y comprobar que el método de la base de datos para acceder a la base de datos es correcto.
