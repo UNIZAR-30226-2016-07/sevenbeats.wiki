@@ -1,1 +1,0 @@
-Tenemos que añadir aquí lecciones aprendidas.
