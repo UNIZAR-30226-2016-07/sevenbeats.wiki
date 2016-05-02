@@ -3,11 +3,13 @@
 ## MainActivity:
 1. Problemas con la visualización de álbumes en distintos tamaños de pantallas.<br>
  Solución: Adaptar desde el código las imágenes en tiempo de ejecución, y crear una clase que mantiene el formato cuadrado de los álbumes.
+2. Al volver a la pantalla principal desde SeeAlbum no se volvía a la lista de álbumes.<br>
+ Solución: Modificar la acción del botón atrás.
 
 ## SeeAlbum:
 1. Problemas con threads: Android dio problemas al descargar la imagen de la URL en el thread principal ya que era demasiada carga de trabajo para él.<br>
  Solución: crear un nuevo thread para realizar la tarea. 
-1. Problemas con la ruta: las ruta a la carpeta drawable no funcionaba de la forma esperada.<br>
+2. Problemas con la ruta: las ruta a la carpeta drawable no funcionaba de la forma esperada.<br>
  Solución: consultar en la documentación como acceder a la carpeta drawable.
 
 ##SeeSong:
