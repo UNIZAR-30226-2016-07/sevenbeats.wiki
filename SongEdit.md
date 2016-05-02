@@ -1,4 +1,4 @@
-En la ventana principal tenemos 4 entradas de datos y un botón de confirmar.
+En esta actividad se muestra el menú de edición/introducción de una canción en la Base de Datos. En la ventana principal tenemos 4 entradas de datos y un botón de confirmar.
 
 Los ids de las entradas de información son:
 * Título de la canción: "SongEdit_texto_titulo"
