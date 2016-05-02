@@ -1,5 +1,9 @@
 # Clases:
 
+## MainActivity:
+1. Problemas con la visualización de álbumes en distintos tamaños de pantallas.<br>
+ Solución: Adaptar desde el código las imágenes en tiempo de ejecución, y crear una clase que mantiene el formato cuadrado de los álbumes.
+
 ## SeeAlbum:
 1. Problemas con threads: Android dio problemas al descargar la imagen de la URL en el thread principal ya que era demasiada carga de trabajo para él.<br>
  Solución: crear un nuevo thread para realizar la tarea. 
