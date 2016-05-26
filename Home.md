@@ -4,14 +4,14 @@ Aquí tendremos una descripción general de que en consiste cada clase del proye
 * Información sobre [SongEdit](https://github.com/UNIZAR-30226-2016-07/sevenbeats/wiki/SongEdit).
 * Información sobre [SeeAlbum](https://github.com/UNIZAR-30226-2016-07/sevenbeats/wiki/SeeAlbum).
 * Información sobre [SeeSong](https://github.com/UNIZAR-30226-2016-07/sevenbeats/wiki/SeeSong).
-* Información sobre [SeeListaReproduccion]
+* Información sobre [SeeListaReproduccion](https://github.com/UNIZAR-30226-2016-07/sevenbeats/wiki/SeeListaReproduccion)
 * Información sobre [BaseDatosAdapter](https://github.com/UNIZAR-30226-2016-07/sevenbeats/wiki/BaseDatosAdapter)
-* Información sobre [ActualizarRating]
-* Información sobre [GridCursorAdapter]
-* Información sobre [GridViewItem]
-* Información sobre [PonerCaratula]
-* Información sobre [PonerImagenArtista]
-* Información sobre [SearchResultsActivity]
+* Información sobre [ActualizarRating](https://github.com/UNIZAR-30226-2016-07/sevenbeats/wiki/ActualizarRating)
+* Información sobre [GridCursorAdapter](https://github.com/UNIZAR-30226-2016-07/sevenbeats/wiki/GridCursorAdapter)
+* Información sobre [GridViewItem](https://github.com/UNIZAR-30226-2016-07/sevenbeats/wiki/GridViewItem)
+* Información sobre [PonerCaratula](https://github.com/UNIZAR-30226-2016-07/sevenbeats/wiki/PonerCaratula)
+* Información sobre [PonerImagenArtista](https://github.com/UNIZAR-30226-2016-07/sevenbeats/wiki/PonerImagenArtista)
+* Información sobre [SearchResultsActivity](https://github.com/UNIZAR-30226-2016-07/sevenbeats/wiki/SearchResultsActivity)
 
 Para volver a algún estado anterior del proyecto usando git hay que usar el comando `git checkout <número_de_commit>`. Si queremos borrar definitivamente es algo más complicado, podemos seguir los pasos detallados [aquí](http://stackoverflow.com/questions/4114095/revert-git-repo-to-a-previous-commit).
 
