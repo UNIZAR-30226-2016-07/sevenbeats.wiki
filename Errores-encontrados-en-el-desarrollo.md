@@ -21,3 +21,5 @@
 ## SeeListaReproduccion:
 1. Problemas a la hora de reproducir, debido a que se llegaban a estados no soportados.<br>
  Solución: se tuvo que revisar la información sobre Media Player para cerrarlo correctamente, dado que el fallo resulto ser por cierre incorrecto.
+2. Problemas con los permisos en versiones nuevas de android. Las nuevas versiones android piden los permisos a medida que se van usando.<br>
+ Solución: es el programador el que se debe preocupar de pedir al usuario los permisos. Se creo un método que pide permisos de almacenamiento.
